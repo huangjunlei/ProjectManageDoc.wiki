@@ -1,3 +1,3 @@
-[[What's 敏捷？]]
-[[What's Scrum?]]
-[[Scrum的“3355”]]
+* [[What's 敏捷？]]
+* [[What's Scrum?]]
+* [[Scrum的“3355”]]
